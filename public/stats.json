@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T02:49:17.394Z",
+  "updatedAt": "2026-12-14T23:45:28.983Z",
   "codeforces": {
     "peak": 1626,
     "rank": "expert",
@@ -21,7 +21,7 @@
   },
   "atcoder": {
     "peak": 852,
-    "current": 783,
+    "current": 786,
     "solved": 118
   }
 }
