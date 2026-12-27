@@ -15,7 +15,7 @@ const experiences: Experience[] = [
   {
     title: "Software Engineer",
     company: "QueueBuster POS",
-    period: "Present",
+    period: "Dec 2026 – Present",
     icon: Briefcase,
     location: "Noida, India",
   },
