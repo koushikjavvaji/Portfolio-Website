@@ -18,6 +18,9 @@ const experiences: Experience[] = [
     period: "Dec 2026 – Present",
     icon: Briefcase,
     location: "Noida, India",
+    description: [
+      "Working on the parks vertical: QueueBuster's ticketing, billing, and POS platform for amusement and water parks, whose clients include Wonderla.",
+    ],
   },
   {
     title: "Software Engineer",
