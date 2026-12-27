@@ -52,7 +52,7 @@ const EducationSection = () => {
             // education
           </span>
           <h2 className="text-3xl md:text-4xl font-bold">
-            Where I <span className="text-gradient">Study</span>
+            Where I <span className="text-gradient">Studied</span>
           </h2>
         </motion.div>
 

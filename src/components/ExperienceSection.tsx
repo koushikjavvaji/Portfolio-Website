@@ -1,7 +1,23 @@
 import { motion } from "framer-motion";
-import { Briefcase, Users, Code } from "lucide-react";
+import { Briefcase, Users, type LucideIcon } from "lucide-react";
 
-const experiences = [
+type Experience = {
+  title: string;
+  company: string;
+  period: string;
+  roles?: { label: string; period: string }[];
+  icon: LucideIcon;
+  location?: string;
+  description?: string[];
+};
+
+const experiences: Experience[] = [
+  {
+    title: "Software Engineer",
+    company: "QueueBuster POS",
+    period: "Present",
+    icon: Briefcase,
+  },
   {
     title: "Software Engineer",
     company: "Pine Labs (Mosambee)",
@@ -72,29 +88,33 @@ const ExperienceSection = () => {
                     </span>
                   </div>
                   <p className="text-sm text-primary font-mono mb-3">
-                    {exp.company} · {exp.location}
+                    {[exp.company, exp.location].filter(Boolean).join(" · ")}
                   </p>
-                  <div className="flex flex-wrap gap-2 mb-4">
-                    {exp.roles.map((r) => (
-                      <span
-                        key={r.label}
-                        className="text-xs font-mono px-3 py-1 rounded-full border border-border text-muted-foreground"
-                      >
-                        {r.label} · {r.period}
-                      </span>
-                    ))}
-                  </div>
-                  <ul className="space-y-2">
-                    {exp.description.map((desc, j) => (
-                      <li
-                        key={j}
-                        className="text-sm text-muted-foreground flex gap-2"
-                      >
-                        <span className="text-primary mt-1 shrink-0">›</span>
-                        {desc}
-                      </li>
-                    ))}
-                  </ul>
+                  {exp.roles && (
+                    <div className="flex flex-wrap gap-2 mb-4">
+                      {exp.roles.map((r) => (
+                        <span
+                          key={r.label}
+                          className="text-xs font-mono px-3 py-1 rounded-full border border-border text-muted-foreground"
+                        >
+                          {r.label} · {r.period}
+                        </span>
+                      ))}
+                    </div>
+                  )}
+                  {exp.description && (
+                    <ul className="space-y-2">
+                      {exp.description.map((desc, j) => (
+                        <li
+                          key={j}
+                          className="text-sm text-muted-foreground flex gap-2"
+                        >
+                          <span className="text-primary mt-1 shrink-0">›</span>
+                          {desc}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                 </div>
               </motion.div>
             ))}

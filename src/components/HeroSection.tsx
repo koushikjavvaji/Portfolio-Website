@@ -91,7 +91,7 @@ const HeroSection = () => {
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass">
             <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
             <span className="text-sm font-mono text-muted-foreground">
-              open to new opportunities
+              currently @ QueueBuster
             </span>
           </div>
         </motion.div>
@@ -113,7 +113,7 @@ const HeroSection = () => {
           transition={{ duration: 0.8, delay: 0.7 }}
           className="text-lg md:text-xl text-muted-foreground mb-8 max-w-3xl mx-auto"
         >
-          Software Engineer · AI Voice Agents · Competitive Programmer · Ex-Pine Labs
+          Software Engineer @ QueueBuster · AI Voice Agents · Competitive Programmer · Ex-Pine Labs
         </motion.p>
 
         <motion.div
