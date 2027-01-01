@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T04:26:21.588Z",
+  "updatedAt": "2027-01-01T14:05:19.724Z",
   "codeforces": {
     "peak": 1626,
     "rank": "expert",
@@ -13,7 +13,7 @@
     "airBest": 1536,
     "current": 1810,
     "solved": 81,
-    "air": 3248
+    "air": 3158
   },
   "leetcode": {
     "peak": 0,
